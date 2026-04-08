@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.titillium-unico {
+  font-family: "Titillium Web", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.titillium-web-light {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.titillium-web-regular {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.titillium-web-semibold {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.titillium-web-bold {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.titillium-web-black {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.titillium-web-extralight-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.titillium-web-light-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.titillium-web-regular-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.titillium-web-semibold-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.titillium-web-bold-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* uso de flexbox para centrar contenido */ /* cada div es contenido (contenedor) */ 
+.contenedor {
+    display: flex;
+    justify-content: space-around;                /* mete las cosas al centro pero las reorganiza, algo asi (space-between) */  /* deja espacios en las orillas (space-around) */
+    flex-direction: reverse;
+    background: #ecf0f1;
+    padding: 10px;
+    gap: 10px;
+}
+
+.cajas{
+    display: flex;
+    justify-content: center;                /* mete las cosas al centro */
+    align-items: center;                    /* centra de arriba a abajo */
+    background: #1d84c8;
+    padding: 12px;
+    border-radius: 5px;
+    width: 200px;
+    height: 100px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    background: #366b8f;
+}
+
+.logo{
+    display: flex;
+    align-items: center;               
+    padding-left: 20px;
+    color: #ecf0f1;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.NavLinks{
+    display: flex;
+    gap: 20px;
+    font-size: 24px;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.NavLinks a{
+    color: #ecf0f1;
+    text-decoration: none;
+}
+
+.NavLinks a:hover{
+    color: #f9fd1e;                         /* al pasar el mouse se ve del color que escogi */
+}                                             /* text-decoration: underline; (los pone al toke con el color y rayita abajo) */
+ 
+/* pa la prueba debo estudiar como importar a github
+agregar imagenes
+hacer un navegador
+contenderos
+todo lo visto en clase
+google font para las fuentes y seguir instrucciones
+*/
